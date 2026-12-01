@@ -7,8 +7,8 @@ struct VesselRecord {
     int         vesselId     = 0;
     double      latitude     = 0.0;
     double      longitude    = 0.0;
-    int         speed        = 0;
-    int         course       = 0; // in degrees
+    int         speed        = 0; // knots * 10
+    int         course       = 0; // degrees
     int         age          = 0; // data age in minutes
     std::string date;
     std::string time;
