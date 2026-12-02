@@ -2,7 +2,7 @@
 #include "data_processor.h"
 #include <iostream>
 
-int main() {
+int main(int argc, char** argv) {
     std::string configPath = (argc > 1) ? argv[1] : "config.txt";
 
     std::vector<std::string> dataFiles = readConfig(configPath);
